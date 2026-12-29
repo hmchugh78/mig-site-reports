@@ -1,0 +1,33 @@
+name: Collect
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 2"
+  push:
+    branches: [main]
+    paths: [sites.json, collect.py]
+permissions:
+  contents: write
+concurrency: collect
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        id: run
+        continue-on-error: true
+        env:
+          GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 collect.py
+      - name: Save
+        run: |
+          git config user.name "site-reports"
+          git config user.email "site-reports@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Weekly data" && git pull --rebase && git push)
+      - name: Report problems
+        if: steps.run.outcome == 'failure'
+        run: exit 1
