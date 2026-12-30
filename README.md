@@ -18,3 +18,15 @@ Secrets: `GOOGLE_SERVICE_ACCOUNT`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_I
 - `position` is Google's average position. Lower is better. No position means Google did not show the site for that search.
 - Google hides very rare searches and runs about three days behind.
 - With fewer than about 100 impressions, treat movement as noise.
+
+## Leads by site
+
+Each niche site has its own Sembley intake form. The Zapier workflow "Sembley Intake to HubSpot" (`01a23985-45e7-7ff4-bad4-b8a38b3a1a3b`) recognizes the form and labels the lead.
+
+| Site | Sembley form ID | Label in HubSpot |
+|---|---|---|
+| auto-shop | 20799 (since 2026-12-30) | Task title ends with "(Auto Shop Insurance Group)"; task body says "Lead source: Auto Shop Insurance Group website" |
+
+To count leads: search HubSpot tasks whose subject starts with "Review Sembley intake:" and contains the brand name, by create date, including completed tasks. Leave out obvious tests (McHugh Insurance Group itself, or "TEST").
+
+New site: create its Sembley form, add one line for the form ID to `lib/brands.ts` in that workflow, and add a row here.
