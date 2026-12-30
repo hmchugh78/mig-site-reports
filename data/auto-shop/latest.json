@@ -1,0 +1,136 @@
+{
+ "site": "auto-shop",
+ "name": "Auto Shop Insurance Group",
+ "domain": "autoshopinsurancegroup.com",
+ "collected": "2026-12-30",
+ "errors": {
+  "search": "403 User does not have sufficient permission for site 'sc-domain:autoshopinsurancegroup.com'. See also: https://support.google.com/webmasters/answer/2451999."
+ },
+ "visits": {
+  "last_7": {
+   "views": 28,
+   "visits": 26,
+   "pages": [
+    {
+     "name": "/",
+     "views": 24,
+     "visits": 24
+    },
+    {
+     "name": "/get-a-quote/",
+     "views": 1,
+     "visits": 0
+    },
+    {
+     "name": "/lander",
+     "views": 1,
+     "visits": 1
+    },
+    {
+     "name": "/contact/",
+     "views": 1,
+     "visits": 0
+    },
+    {
+     "name": "/favicon.ico",
+     "views": 1,
+     "visits": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "(direct)",
+     "views": 26,
+     "visits": 26
+    },
+    {
+     "name": "autoshopinsurancegroup.com",
+     "views": 2,
+     "visits": 0
+    }
+   ],
+   "devices": [
+    {
+     "name": "desktop",
+     "views": 15,
+     "visits": 15
+    },
+    {
+     "name": "mobile",
+     "views": 13,
+     "visits": 11
+    }
+   ]
+  },
+  "prior_7": {
+   "views": 0,
+   "visits": 0,
+   "pages": [],
+   "sources": [],
+   "devices": []
+  },
+  "last_28": {
+   "views": 40,
+   "visits": 40,
+   "pages": [
+    {
+     "name": "/",
+     "views": 40,
+     "visits": 40
+    }
+   ],
+   "sources": [
+    {
+     "name": "(direct)",
+     "views": 40,
+     "visits": 40
+    }
+   ],
+   "devices": [
+    {
+     "name": "desktop",
+     "views": 20,
+     "visits": 20
+    },
+    {
+     "name": "mobile",
+     "views": 20,
+     "visits": 20
+    }
+   ]
+  },
+  "prior_28": {
+   "views": 0,
+   "visits": 0,
+   "pages": [],
+   "sources": [],
+   "devices": []
+  }
+ },
+ "health": {
+  "/": {
+   "status": 200,
+   "seconds": 0.13,
+   "landed_on": "https://autoshopinsurancegroup.com/",
+   "hidden_from_google": false
+  },
+  "/sitemap.xml": {
+   "status": 200,
+   "seconds": 0.13,
+   "landed_on": "https://autoshopinsurancegroup.com/sitemap.xml",
+   "hidden_from_google": false
+  },
+  "/robots.txt": {
+   "status": 200,
+   "seconds": 0.07,
+   "landed_on": "https://autoshopinsurancegroup.com/robots.txt",
+   "hidden_from_google": false
+  },
+  "/get-a-quote/": {
+   "status": 200,
+   "seconds": 0.09,
+   "landed_on": "https://autoshopinsurancegroup.com/get-a-quote/",
+   "hidden_from_google": false
+  }
+ }
+}
