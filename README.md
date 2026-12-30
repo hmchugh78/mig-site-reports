@@ -10,7 +10,7 @@ Search rankings, visitors and site health for every MIG niche site. Data only; n
 Secrets: `GOOGLE_SERVICE_ACCOUNT`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Adding a site
-1. In Search Console, open the new property > Settings > Users and permissions, and add the service account email as a **Restricted** user.
+1. Add the site to `sites.json` (step 3) and push. The run writes a DNS record value to `verification.json`. Add it in Cloudflare as a TXT record on the main domain, then run again. The service account proves ownership itself, because Search Console's Add user form has rejected new service accounts since April 2026 ("email not found"). This makes it an owner of the property, so guard its key. `collect.py` only ever asks for read-only access. Leave the TXT record in place.
 2. Turn on Cloudflare Web Analytics for the site.
 3. Add the site to `sites.json` with about 20 keywords buyers really use.
 

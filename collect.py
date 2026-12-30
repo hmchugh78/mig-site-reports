@@ -5,23 +5,23 @@ from pathlib import Path
 R=Path(__file__).resolve().parent
 G=os.environ.get('GOOGLE_API','https://www.googleapis.com'); GT=os.environ.get('GOOGLE_TOKEN','https://oauth2.googleapis.com/token')
 CF=os.environ.get('CLOUDFLARE_API','https://api.cloudflare.com/client/v4/graphql')
-def call(url,body=None,token=None,form=False):
+def call(url,body=None,token=None,form=False,method=None):
     h={'User-Agent':'mig-site-reports'}
     if token: h['Authorization']='Bearer '+token
     data=None
     if body is not None:
         data=(urllib.parse.urlencode(body) if form else json.dumps(body)).encode(); h['Content-Type']='application/x-www-form-urlencoded' if form else 'application/json'
-    try: return json.loads(urllib.request.urlopen(urllib.request.Request(url,data,h),timeout=60).read() or b'{}')
+    try: return json.loads(urllib.request.urlopen(urllib.request.Request(url,data,h,method=method),timeout=60).read() or b'{}')
     except urllib.error.HTTPError as e:
         try: m=json.loads(e.read()); m=m.get('error_description') or (m.get('error') or {}).get('message') if isinstance(m.get('error'),dict) or 'error_description' in m else str(m)[:200]
         except Exception: m=''
         raise RuntimeError(f'{e.code} {m}'.strip()) from None
 b64=lambda b:base64.urlsafe_b64encode(b).rstrip(b'=').decode()
-def google_token():
+def google_token(scope='webmasters.readonly'):
     raw=os.environ.get('GOOGLE_SERVICE_ACCOUNT','')
     if not raw: raise RuntimeError('GOOGLE_SERVICE_ACCOUNT secret is missing')
     k=json.loads(raw); now=int(time.time())
-    msg=b64(b'{"alg":"RS256","typ":"JWT"}')+'.'+b64(json.dumps(dict(iss=k['client_email'],scope='https://www.googleapis.com/auth/webmasters.readonly',aud='https://oauth2.googleapis.com/token',iat=now,exp=now+3000)).encode())
+    msg=b64(b'{"alg":"RS256","typ":"JWT"}')+'.'+b64(json.dumps(dict(iss=k['client_email'],scope='https://www.googleapis.com/auth/'+scope,aud='https://oauth2.googleapis.com/token',iat=now,exp=now+3000)).encode())
     with tempfile.NamedTemporaryFile('w') as f:
         os.chmod(f.name,0o600); f.write(k['private_key']); f.flush()
         sig=subprocess.run(['openssl','dgst','-sha256','-sign',f.name],input=msg.encode(),capture_output=True,check=True).stdout
