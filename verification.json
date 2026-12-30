@@ -1,9 +1,6 @@
 {
  "autoshopinsurancegroup.com": {
-  "status": "waiting for DNS record",
-  "type": "TXT",
-  "name": "@",
-  "value": "google-site-verification=0l0xxUzqtSVVPRjlnZqJn35qHgN5BCwsiFG9UVQIvkI",
-  "detail": "400 The necessary verification token could not be found on your site."
+  "status": "connected",
+  "value": "google-site-verification=0l0xxUzqtSVVPRjlnZqJn35qHgN5BCwsiFG9UVQIvkI"
  }
 }

@@ -3,8 +3,204 @@
  "name": "Auto Shop Insurance Group",
  "domain": "autoshopinsurancegroup.com",
  "collected": "2026-12-30",
- "errors": {
-  "search": "403 User does not have sufficient permission for site 'sc-domain:autoshopinsurancegroup.com'. See also: https://support.google.com/webmasters/answer/2451999."
+ "errors": {},
+ "search": {
+  "last_7": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": null
+   },
+   "queries": [],
+   "pages": []
+  },
+  "prior_7": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": null
+   },
+   "queries": [],
+   "pages": []
+  },
+  "last_28": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": null
+   },
+   "queries": [],
+   "pages": []
+  },
+  "prior_28": {
+   "total": {
+    "clicks": 0,
+    "impressions": 0,
+    "position": null
+   },
+   "queries": [],
+   "pages": []
+  },
+  "daily": [],
+  "query_pages": [],
+  "keywords": [
+   {
+    "keyword": "auto shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "garage liability insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "garagekeepers insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "garage liability vs garagekeepers",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "body shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "collision shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "tire shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "transmission shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "fleet repair shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "mechanic shop insurance",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance cost",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance delaware",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance pennsylvania",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance new jersey",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "auto repair shop insurance maryland",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "garage insurance delaware",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "workers comp for auto repair shops",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "does insurance cover customer cars in my shop",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   },
+   {
+    "keyword": "test drive insurance auto shop",
+    "position": null,
+    "previous": null,
+    "impressions": 0,
+    "clicks": 0
+   }
+  ],
+  "sitemaps": [
+   {
+    "path": "https://autoshopinsurancegroup.com/sitemap.xml",
+    "lastDownloaded": "2026-12-29T21:18:43.412Z",
+    "isPending": false,
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+     {
+      "type": "web",
+      "submitted": "31",
+      "indexed": "0"
+     }
+    ]
+   }
+  ]
  },
  "visits": {
   "last_7": {
@@ -110,25 +306,25 @@
  "health": {
   "/": {
    "status": 200,
-   "seconds": 0.13,
+   "seconds": 0.18,
    "landed_on": "https://autoshopinsurancegroup.com/",
    "hidden_from_google": false
   },
   "/sitemap.xml": {
    "status": 200,
-   "seconds": 0.13,
+   "seconds": 0.09,
    "landed_on": "https://autoshopinsurancegroup.com/sitemap.xml",
    "hidden_from_google": false
   },
   "/robots.txt": {
    "status": 200,
-   "seconds": 0.07,
+   "seconds": 0.09,
    "landed_on": "https://autoshopinsurancegroup.com/robots.txt",
    "hidden_from_google": false
   },
   "/get-a-quote/": {
    "status": 200,
-   "seconds": 0.09,
+   "seconds": 0.1,
    "landed_on": "https://autoshopinsurancegroup.com/get-a-quote/",
    "hidden_from_google": false
   }
